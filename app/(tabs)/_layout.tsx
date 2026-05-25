@@ -12,8 +12,9 @@ export default function TabLayout() {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
+        tabBarActiveTintColor: '#ffd33d',
         headerShown: false,
+        headerShadowVisible: false,
         tabBarButton: HapticTab,
       }}>
       <Tabs.Screen
@@ -28,6 +29,20 @@ export default function TabLayout() {
         options={{
           title: 'Explore',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name='viereck'
+        options={{
+          title: 'Viereck',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen 
+        name='Dreieck'
+        options={{
+          title: 'Dreieck',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name='triangle.fill' color={color} />
         }}
       />
     </Tabs>

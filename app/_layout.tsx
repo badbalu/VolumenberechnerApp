@@ -17,6 +17,8 @@ export default function RootLayout() {
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
+        <Stack.Screen name='Viereck' options={{ title: 'viereck'}} />
+        <Stack.Screen name='Dreieck' options={{ title: 'dreieck'}} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>
